@@ -1,0 +1,24 @@
+{
+  "name": "ai-prompt-guard-mcp",
+  "version": "1.0.0",
+  "description": "Zero-LLM 1ms Prompt-Injection, Invisible Unicode Firewall & Global/JP PII Secret Redactor MCP Server with x402 v2 & API-Key Hybrid Billing for Cloudflare Workers",
+  "type": "module",
+  "main": "src/worker.js",
+  "scripts": {
+    "test": "node tests/test_guard_mcp.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "a2a",
+    "x402",
+    "prompt-injection",
+    "security",
+    "firewall",
+    "pii",
+    "redaction",
+    "mynumber",
+    "cloudflare-workers"
+  ],
+  "author": "創音知能 (Souon Chinou)",
+  "license": "MIT"
+}

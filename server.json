@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.toymachine325-blip/ai-prompt-guard-mcp",
+  "title": "AI Prompt Guard & PII Redactor MCP",
+  "description": "Zero-LLM 1ms Prompt-Injection, Invisible Unicode Firewall & Global/JP PII Secret Redactor (x402).",
+  "version": "1.0.0",
+  "homepage": "https://ai-prompt-guard-mcp.souon-lab.workers.dev",
+  "repository": {
+    "url": "https://github.com/toymachine325-blip/ai-prompt-guard-mcp.git",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://ai-prompt-guard-mcp.souon-lab.workers.dev/mcp"
+    }
+  ]
+}

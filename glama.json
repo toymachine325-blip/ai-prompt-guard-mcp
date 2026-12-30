@@ -1,0 +1,28 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "name": "ai-prompt-guard-mcp",
+  "title": "AI Prompt Guard & PII Redactor MCP",
+  "description": "Zero-LLM 1ms prompt-injection firewall (EN/JA overrides, role spoofing, Unicode Tag/Bidi smuggling, Markdown exfiltration, Base64 decode) and global/JP PII + secret redactor (API keys, Luhn cards, MyNumber Mod-11) with x402 v2.",
+  "type": "mcp_server",
+  "status": "production",
+  "maintainers": [
+    "toymachine325-blip"
+  ],
+  "transport": [
+    "http"
+  ],
+  "homepage": "https://ai-prompt-guard-mcp.souon-lab.workers.dev",
+  "repository": "https://github.com/toymachine325-blip/ai-prompt-guard-mcp",
+  "keywords": [
+    "mcp",
+    "a2a",
+    "x402",
+    "prompt-injection",
+    "ai-security",
+    "pii-redaction",
+    "secret-scanner",
+    "mynumber",
+    "owasp-llm01",
+    "streamable-http"
+  ]
+}
